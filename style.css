@@ -654,9 +654,10 @@ textarea{resize:vertical}
 .big{font:700 clamp(30px,3.6vw,46px)/1.18 var(--kufi);text-decoration:none;display:inline-block;transition:color .2s}
 .big:hover{color:var(--brass-light)}
 .hours{
-  display:grid;grid-template-columns:auto 1fr;gap:5px 24px;font-size:16px;
+  display:grid;grid-template-columns:auto 1fr;gap:6px 22px;font-size:16px;
   margin-top:6px;
 }
+.hours span:nth-child(even){white-space:nowrap}
 .place{display:grid;gap:14px}
 .place-photo{position:relative;overflow:hidden;border-radius:18px;border:1px solid rgb(229 201 158/.22)}
 .place-photo img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 45%}
@@ -768,7 +769,7 @@ dialog img{width:100%;max-height:76vh;object-fit:contain;display:block}
   .arcade p{font-size:15px}
   .kinds{grid-template-columns:1fr}
   .w6{aspect-ratio:4/3}.w3{grid-column:span 6}.w2{grid-column:span 3}.w2:last-child{grid-column:span 6;aspect-ratio:16/10}
-  .hours{font-size:15px;column-gap:16px}
+  .hours{font-size:14px;column-gap:12px}
   .two{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr;gap:14px}
   .phone-acts{flex-direction:column}
